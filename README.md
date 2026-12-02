@@ -37,16 +37,16 @@ https://github.com/SoundBoyGit/cmsc115-unit8lab1
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- All three: testSumEvenNumbers(), testOddNumbers(), and testEmpty().
 
 ## What was the issue in the code?
--
+-sum started at 1 instead of 0, and the loop used <= values.length, which went one past the last index and crashed.
 
 ## What change did you make to fix it?
--
+-I set sum to start at 0 and changed <= to < in the loop condition.
 
 ## How did the tests help guide your fix?
--
+-The empty-array test exposed the out-of-bounds crash, and the odd-numbers test expecting 0 showed sum was starting at the wrong value.
 
 ---
 
