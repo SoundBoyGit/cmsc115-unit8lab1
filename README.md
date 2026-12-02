@@ -1,36 +1,36 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Miguel Ortiz
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/SoundBoyGit/cmsc115-unit8lab1
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
--
+-The original starter project, BuggyProgram.java with its three unfixed methods, the three JUnit test classes (Task1Test, Task2Test, Task3Test), README.md, reflection.md, and the project configuration files.
 
 ## What was the purpose of this commit?
--
+- save baseline of the original code before making any changes, so each fix could be tracked as its own commit and compared against the starting version.
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- Both testGrades() and testEdges()
 
 ## What was the issue in the code?
--
+-The "Exceeds" and "Meets" were swapped, so a score of 95 returned "Meets" instead of "Exceeds". also used > instead of >=, so scores of exactly 90 and 80 landed in the wrong category.
 
 ## What change did you make to fix it?
--
+-I swapped the return values so 90 and above returns "Exceeds" and 80 and above returns "Meets" and changed both comparisons from > to >= so the boundary scores are included
 
 ## How did the tests help guide your fix?
--
+- - They showed expected results, including the 90 and 80 edge cases.
 
 ---
 
